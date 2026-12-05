@@ -1,0 +1,8 @@
+TEAM NEXUS RELEASE 2 - LOCAL SETUP
+
+Open this extracted folder in VS Code. Use Node.js 22.12 or newer.
+Run npm install, then npm run build, then npm start.
+Open http://localhost:3000 (or the PORT in .env).
+See README_RELEASE2.md for tests and deployment.
+The docs folder contains original Release 1 materials for reference; update them before submission.
+Do not submit or commit .env. It contains private configuration.

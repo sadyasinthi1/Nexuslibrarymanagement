@@ -1,5 +1,16 @@
 node_modules/
 .env
+.env.*
+!.env.example
 .DS_Store
 *.log
 coverage/
+dist/
+cypress/videos/
+cypress/screenshots/
+
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
